@@ -2,5 +2,5 @@
   { "name": "Video 1", "file": "script1.txt" },
   { "name": "Video 2", "file": "script2.txt" },
   { "name": "Video 3", "file": "script3.txt" },
-  { "name": "FB ads", "file": "Facebook ads.txt" }
+  { "name": "FB ads", "file": "Facebook_ads.txt" }
 ]
